@@ -1,0 +1,9 @@
+{
+  "max_daily_spend": 0.1,
+  "max_tx_value": 0.05,
+  "require_approval_above": 0.01,
+  "whitelist": [],
+  "blacklist": [],
+  "allowed_networks": ["mainnet", "base", "optimism", "arbitrum"],
+  "blocked_patterns": ["approve", "setApprovalForAll", "transferFrom", "safeTransferFrom"]
+}
